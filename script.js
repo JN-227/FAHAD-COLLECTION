@@ -15,32 +15,38 @@ document.addEventListener('DOMContentLoaded', () => {
         { src: 'TYPE10.jpg', cat: 'Mode' }, { src: 'TYPE 11.jpg', cat: 'Mode' },
 
         { src: 'MODEL 1.jpg', cat: 'Luxe' }, { src: 'MODEL 2.jpg', cat: 'Luxe' }, { src: 'MODEL 3.jpg', cat: 'Luxe' },
-        { src: 'MODEL 4.jpg', cat: 'Luxe' }, { src: 'MODEL 5.jpg', cat: 'Luxe' },{ src: 'F 1.jpg', cat: 'Femme' }, { src: 'F 2.jpg', cat: 'Femme' },
+        { src: 'MODEL 4.jpg', cat: 'Luxe' }, { src: 'MODEL 5.jpg', cat: 'Luxe' },
 
         // Hommes (HOM & HOMME)
         { src: 'HOM 1.jpg', cat: 'Homme' }, { src: 'HOM 2.jpg', cat: 'Homme' }, { src: 'HOM 3.jpg', cat: 'Homme' },
         { src: 'HOM 4.jpg', cat: 'Homme' }, { src: 'HOM 5.jpg', cat: 'Homme' }, { src: 'HOM 6.jpg', cat: 'Homme' },
         { src: 'HOM 7.jpg', cat: 'Homme' }, { src: 'HOM 8.jpg', cat: 'Homme' }, { src: 'HOM 9.jpg', cat: 'Homme' },
         { src: 'HOM 10.jpg', cat: 'Homme' }, { src: 'HOM 11.jpg', cat: 'Homme' }, { src: 'HOM 12.jpg', cat: 'Homme' },
-        { src: 'HOM 13.jpg', cat: 'Homme' }, { src: 'HOM 12s.jpg', cat: 'Homme' }, { src: 'HOM 15.jpg', cat: 'Homme' },
+        { src: 'HOM 13.jpg', cat: 'Homme' }, { src: 'HOM 24.jpg', cat: 'Homme' }, { src: 'HOM 15.jpg', cat: 'Homme' },
         { src: 'HOM 16.jpg', cat: 'Homme' }, { src: 'HOM 17.jpg', cat: 'Homme' }, { src: 'HOM 18.jpg', cat: 'Homme' },
-        { src: 'HOM 19.jpg', cat: 'Homme' }, { src: 'HOM 20.jpg', cat: 'Homme' }, { src: 'HOM 21.jpg', cat: 'Homme' },
+        { src: 'HOM 19.jpg', cat: 'Homme' }, { src: 'HOM 24.2.jpg', cat: 'Homme' }, { src: 'HOM 21.jpg', cat: 'Homme' },
         { src: 'HOM 22.jpg', cat: 'Homme' }, { src: 'HOM 23.jpg', cat: 'Homme' }, { src: 'HOM 24.jpg', cat: 'Homme' },
-        { src: 'HOM 24.1.jpg', cat: 'Homme' }, { src: 'HOM 24.2.jpg', cat: 'Homme' }, { src: 'HOM 25.jpg', cat: 'Homme' },
+        { src: 'HOM 24.1.jpg', cat: 'Homme' }, { src: 'HOM 20.jpg', cat: 'Homme' }, { src: 'HOM 25.jpg', cat: 'Homme' },
         { src: 'HOM 26.jpg', cat: 'Homme' }, { src: 'HOM 27.jpg', cat: 'Homme' }, { src: 'HOM 28.jpg', cat: 'Homme' },
         { src: 'HOM 29.jpg', cat: 'Homme' },
+
+        { src: 'TISSU POUR HOMME 19.jpg', cat: 'Mode' }, { src: 'TISSU POUR HOMME 5.jpg', cat: 'Mode' }, { src: 'TISSU POUR HOMME 9.jpg', cat: 'Mode' },
+        { src: 'TISSU POUR HOMME 2.jpg', cat: 'Mode' }, { src: 'TISSU POUR HOMME 6.jpg', cat: 'Mode' }, { src: 'TISSU POUR HOMME 10.jpg', cat: 'Mode' },
+        { src: 'TISSU POUR HOMME 3.jpg', cat: 'Mode' }, { src: 'TISSU POUR HOMME 7.jpg', cat: 'Mode' }, { src: 'TISSU POUR HOMME 20.jpg', cat: 'Mode' },
+        { src: 'TISSU POUR HOMME 4.jpg', cat: 'Mode' }, { src: 'TISSU POUR HOMME 8.jpg', cat: 'Mode' },
+
 
         { src: 'HOMME 1.jpg', cat: 'Homme' }, { src: 'HOMME 2.jpg', cat: 'Homme' }, { src: 'HOMME 3.jpg', cat: 'Homme' },
         { src: 'HOMME 4.jpg', cat: 'Homme' }, { src: 'HOMME 5.jpg', cat: 'Homme' }, { src: 'HOMME 6.jpg', cat: 'Homme' },
         { src: 'HOMME 7.jpg', cat: 'Homme' }, { src: 'HOMME 8.jpg', cat: 'Homme' }, { src: 'HOMME 9.jpg', cat: 'Homme' },
         { src: 'HOMME 10.jpg', cat: 'Homme' }, { src: 'HOMME 11.jpg', cat: 'Homme' }, { src: 'HOMME 12.jpg', cat: 'Homme' },
-        { src: 'HOMME 13.jpg', cat: 'Homme' }, { src: 'HOMME 15.jpg', cat: 'Homme' }, { src: 'HOMME 16.jpg', cat: 'Homme' },
+        { src: 'HOMME 16.jpg', cat: 'Homme' }, { src: 'HOMME 15.jpg', cat: 'Homme' }, { src: 'HOMME 13.jpg', cat: 'Homme' },
 
         // Divers / WhatsApp
         { src: '8.jpg', cat: 'Collection' }, { src: 'IMG-20260204-WA0064.jpg', cat: 'Collection' },
-        { src: '17.jpg', cat: 'Collection' }, { src: '14.jpg', cat: 'Collection' },
-        { src: '9.jpg', cat: 'Collection' }, { src: '10.jpg', cat: 'Collection' },
-        { src: '11.jpg', cat: 'Collection' },
+        { src: 'PENTALON POUR HOMME GN17.jpg', cat: 'Collection' }, 
+        { src: 'PENTALON POUR HOMME GN11.jpg', cat: 'Collection' }, { src: 'PENTALON POUR HOMME GN2.jpg', cat: 'Collection' },
+        { src: 'PENTALON POUR HOMME GN23.jpg', cat: 'Collection' }, { src: 'F 1.jpg', cat: 'Femme' }, { src: 'F 2.jpg', cat: 'Femme' },
 
         // Détails
         { src: '1.04.jpg', cat: 'Détail' }, { src: '1.08.jpg', cat: 'Détail' }, { src: '1.09.jpg', cat: 'Détail' }
